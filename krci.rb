@@ -5,21 +5,21 @@
 class Krci < Formula
   desc "KubeRocketCI CLI - Command-line interface for the KubeRocketCI platform"
   homepage "https://github.com/KubeRocketCI/cli"
-  version "0.20.0"
+  version "0.21.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/KubeRocketCI/cli/releases/download/v0.20.0/krci_Darwin_x86_64.tar.gz"
-      sha256 "daad558637b830d69eff75772801a4807027a76fddaa62630d73bf89d99cbf6c"
+      url "https://github.com/KubeRocketCI/cli/releases/download/v0.21.0/krci_Darwin_x86_64.tar.gz"
+      sha256 "e19860779263dab12711e89c8942cf7389c627ddc0de0e378aa06f36e17508d5"
 
       define_method(:install) do
         bin.install "krci"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/KubeRocketCI/cli/releases/download/v0.20.0/krci_Darwin_arm64.tar.gz"
-      sha256 "74ac6a830ba7b7d113baf9028e982a9a92e2f01066dc523b75aa3772d7e98ad1"
+      url "https://github.com/KubeRocketCI/cli/releases/download/v0.21.0/krci_Darwin_arm64.tar.gz"
+      sha256 "ca77c1994ebb1964574a1eb6dccc9e0e97b3ba2e14b6fb9f745643d601993ac9"
 
       define_method(:install) do
         bin.install "krci"
@@ -29,15 +29,15 @@ class Krci < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/KubeRocketCI/cli/releases/download/v0.20.0/krci_Linux_x86_64.tar.gz"
-      sha256 "abc9f4d2f6e2a11ea091ff957271e4581618573ae80a68cda65beaab810b2fd4"
+      url "https://github.com/KubeRocketCI/cli/releases/download/v0.21.0/krci_Linux_x86_64.tar.gz"
+      sha256 "64ff9ffbd8ae1c44a4abb70b1329e9033f704c9e5b303a1648da36e802f7b269"
       define_method(:install) do
         bin.install "krci"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/KubeRocketCI/cli/releases/download/v0.20.0/krci_Linux_arm64.tar.gz"
-      sha256 "65e5693b761d85dc1a2a676c38a28fac1be22b902174637523deda5870b27d92"
+      url "https://github.com/KubeRocketCI/cli/releases/download/v0.21.0/krci_Linux_arm64.tar.gz"
+      sha256 "7c5a1353780761b1a408997cb5aeb708a3ceb56abd1eb168cd4ae534e7defbab"
       define_method(:install) do
         bin.install "krci"
       end
